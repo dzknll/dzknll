@@ -14,7 +14,7 @@ I'm an Informatics student at Universitas Padjadjaran with an interest in cybers
 * 🎩 Fedora enjoyer
 * 🚩 CTF
 * 🐧 LARPing like a mf
-
+* 💻 ThinkPad loyalist
 ### GitHub
 
 [github.com/dzknll](https://github.com/dzknll)
