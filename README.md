@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?size=30&lines=Hello+Friend%21)](https://git.io/typing-svg)
 
-# I'm dzknll! 👋
+# I'm Dzaka Naylan Luqmansyah! 👋
 
 I'm an Informatics student at Universitas Padjadjaran with an interest in cybersecurity. I'm currently building my technical foundations through hands-on CTF practice, Linux, and programming.
 
