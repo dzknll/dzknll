@@ -10,9 +10,10 @@ I'm an Informatics student at Universitas Padjadjaran with an interest in cybers
 - **Field of Interest:** Cybersecurity
 - **Current Focus:** CTF, Digital Forensics, Cryptography
 
-### Selected Work
-
-- [CTF Write-ups](https://github.com/dzknll/ctf-writeups) — Technical documentation and selected CTF challenges.
+### Things That Tickle My Brain
+* 🎩 Fedora enjoyer
+* 🚩 CTF
+* 🐧 LARPing like a mf
 
 ### GitHub
 
