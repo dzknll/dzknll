@@ -2,13 +2,13 @@
 
 # I'm Dzaka Naylan Luqmansyah! 👋
 
-I'm an Informatics student at Universitas Padjadjaran with an interest in cybersecurity. I'm currently building my technical foundations through hands-on CTF practice, Linux, and programming.
+I'm an Informatics student at Universitas Padjadjaran obsessed with cybersecurity and low-level stuff—learning by breaking things through CTFs, Linux, and programming.
 
 ### About Me
 
 - **University:** Universitas Padjadjaran
 - **Field of Interest:** Cybersecurity
-- **Current Focus:** CTF, Digital Forensics, Cryptography
+- ***Usually Doing:** CTF, Digital Forensics, Cryptography
 
 ### Things That Tickle My Brain
 * 🎩 Fedora enjoyer
