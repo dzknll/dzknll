@@ -8,7 +8,7 @@ I'm an Informatics student at Universitas Padjadjaran obsessed with cybersecurit
 
 - **University:** Universitas Padjadjaran
 - **Field of Interest:** Cybersecurity
-- ***Usually Doing:** CTF, Digital Forensics, Cryptography
+- ***Usually Doing:** Forensics, Crypto, Web. 
 
 ### Things That Tickle My Brain
 * 🎩 Fedora enjoyer
